@@ -1,0 +1,19 @@
+{
+  "data": [
+    { "timestamp": 1717200000, "price": 100.0, "volume": 1000.0, "turnover": 100000.0 },
+    { "timestamp": 1717286400, "price": 102.5, "volume": 1100.0, "turnover": 112750.0 },
+    { "timestamp": 1717372800, "price": null, "volume": 950.0, "turnover": 95950.0 },
+    { "timestamp": 1717459200, "price": 105.0, "volume": null, "turnover": 126000.0 },
+    { "timestamp": 1717545600, "price": 103.0, "volume": 1050.0, "turnover": null },
+    { "timestamp": 1717632000, "price": 99.0, "volume": 980.0, "turnover": 97020.0 },
+    { "timestamp": 1717718400, "price": null, "volume": null, "turnover": 87750.0 },
+    { "timestamp": 1717804800, "price": 101.0, "volume": 1000.0, "turnover": 101000.0 },
+    { "timestamp": 1717891200, "price": 104.0, "volume": 1150.0, "turnover": 119600.0 },
+    { "timestamp": 1717977600, "price": 108.0, "volume": 1300.0, "turnover": 140400.0 },
+    { "timestamp": 1718064000, "price": 110.0, "volume": 1400.0, "turnover": 154000.0 },
+    { "timestamp": 1718150400, "price": null, "volume": 1200.0, "turnover": null },
+    { "timestamp": 1718236800, "price": 109.0, "volume": 1250.0, "turnover": 136250.0 },
+    { "timestamp": 1718323200, "price": 112.0, "volume": 1350.0, "turnover": 151200.0 },
+    { "timestamp": 1718409600, "price": 500.0, "volume": 50.0, "turnover": 25000.0 }
+  ]
+}
